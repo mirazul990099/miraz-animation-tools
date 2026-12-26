@@ -1,0 +1,16 @@
+
+{
+  "name": "miraz-animation-tools",
+  "owner": {
+    "name": "Miraz"
+  },
+  "metadata": {
+    "description": "MIRAZ 2D Animation Studio Plugin Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "miraz-2d-animation-studio",
+      "source": "./plugins/miraz-2d-animation-studio"
+    }
+  ]
+}
